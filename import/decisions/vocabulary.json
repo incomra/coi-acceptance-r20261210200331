@@ -1,0 +1,65 @@
+{
+  "decisions": [
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Depot",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/688140-depots-r20261210200331.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210200331: the cited page states it.",
+      "term": "Depot"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Dispatch",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/622723-dispatch-r20261210200331.md"
+        }
+      ],
+      "limitations": [
+        "content/ACC/622723-dispatch-r20261210200331.md: unconverted jira at line 17"
+      ],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210200331: the cited page states it.",
+      "term": "Dispatch"
+    },
+    {
+      "ambiguityResolutions": [
+        {
+          "ambiguity": "a-6",
+          "decision": "A large depot serving a region; routing pages use hub loosely"
+        }
+      ],
+      "decisionReference": "vocabulary/Hub",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/622746-routing-r20261210200331.md"
+        },
+        {
+          "path": "content/ACC/688140-depots-r20261210200331.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210200331: the cited page states it.",
+      "term": "Hub"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Region",
+      "evidenceBasis": [
+        {
+          "path": "content/ACC/622768-regions-r20261210200331.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210200331: the cited page states it.",
+      "term": "Region"
+    }
+  ],
+  "exportRevision": "c9cef7e09a89b7b042b9865579009a9acc10968b",
+  "phase": "Vocabulary",
+  "schemaVersion": 1
+}
